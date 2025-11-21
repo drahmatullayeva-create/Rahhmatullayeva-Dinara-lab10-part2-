@@ -1,0 +1,1 @@
+# Rahhmatullayeva-Dinara-lab10-part2-
